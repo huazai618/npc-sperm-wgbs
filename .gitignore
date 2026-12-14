@@ -1,0 +1,17 @@
+# Keep study inputs and generated results local.
+/*
+!/.gitignore
+!/README.md
+!/scripts/
+scripts/**
+!scripts/**/
+!scripts/**/*.py
+!scripts/**/*.R
+!scripts/**/*.sh
+**/.DS_Store
+**/.__*
+**/._*
+**/.env*
+**/.Rhistory
+**/.RData
+**/__pycache__/
